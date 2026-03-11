@@ -9,7 +9,7 @@
 }
 
 h1 {
-  color: #333;
+  color: #9932cc;
   margin-bottom: 20px;
 }
 
@@ -17,7 +17,7 @@ h1 {
   font-size: 24px;
   font-weight: bold;
   margin-bottom: 20px;
-  color: #555;
+  color: #9932cc;
 }
 
 .board {
@@ -39,15 +39,15 @@ h1 {
 }
 
 .snake-head {
-  background-color: #4CAF50;
+  background-color: #8a2be2;
 }
 
 .snake-body {
-  background-color: #66BB6A;
+  background-color: #9932cc;
 }
 
 .food {
-  background-color: #FF5722;
+  background-color: #ffffff;
   border-radius: 50%;
 }
 
@@ -68,7 +68,7 @@ h1 {
 }
 
 .game-over button {
-  background-color: #4CAF50;
+  background-color: #9932cc;
   color: white;
   border: none;
   padding: 10px 20px;
@@ -79,5 +79,5 @@ h1 {
 }
 
 .game-over button:hover {
-  background-color: #45a049;
+  background-color: #9932cc;
 }
